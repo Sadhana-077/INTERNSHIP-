@@ -1,0 +1,7 @@
+python -m venv myenv
+
+# Activate
+myenv\Scripts\activate
+
+# Install package
+pip install requests
